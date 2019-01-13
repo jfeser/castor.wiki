@@ -17,6 +17,8 @@ Build with `dune build @install`.
 
 Run unit tests with `dune runtest`.
 
+Some of the tests depend on the benchmark databases and will fail if they are not installed.
+
 # Benchmarks
 
 We have two benchmark suites. One is based on TPC-H and one on data from Demomatch.
