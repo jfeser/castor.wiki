@@ -1,17 +1,14 @@
 # Dependencies
 
 * CMPH: `opam pin add cmph https://github.com/jfeser/ocaml-cmph.git`
+* Genhash: `opam pin add genhash https://github.com/jfeser/genhash.git`
 * LLVM: You may want to build with `-DCMAKE_BUILD_TYPE=RelWithDebInfo` to get better errors.
 * PostgreSQL
 * Ocaml: Install OPAM dependencies with `opam pin add castor .` in source dir.
 
-# Configuration
-
-Generate configuration with `dune build @config`. This will create `config.ml` and `config.ini`. Depending on how PostgreSQL is configured, the `tpch_db` and `demomatch_db` entries may need to be changed to point to the right databases. Note that running `dune build @config` will replace any existing configuration with default values.
-
 # Building
 
-Build with `dune build @install`.
+Build with `dune build`.
 
 # Running tests
 
