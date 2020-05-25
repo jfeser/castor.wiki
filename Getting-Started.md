@@ -10,6 +10,16 @@
 
 Build with `dune build`.
 
+# Configuration
+
+Castor looks for the following environment variables:
+* `LLVM_ROOT`: path to the current LLVM root directory
+* `CASTOR_ROOT`: path to the Castor source directory
+* `CASTOR_DB`: Postgres connection string for the DB to use when compiling
+* `CASTOR_COST_DB`: Postgres connection string for the DB to use for the cost model (should be a sample of `CASTOR_DB`)
+* `CASTOR_TPCH_DB`: Postgres connection string for a TPC-H DB
+* `CASTOR_TPCH_TEST_DB`: Postgres connection string for a sample of the TPC-H DB
+
 # Running tests
 
 Run unit tests with `dune runtest`.
